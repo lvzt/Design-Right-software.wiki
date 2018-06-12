@@ -1,1 +1,3 @@
-Welcome to the Design-Right-software wiki!
+Welcome to the Design Right software!
+
+
