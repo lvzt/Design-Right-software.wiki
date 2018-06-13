@@ -1,47 +1,47 @@
 # **Software Operation Manual**<br/>
 # **Index**<br/>
 #
-# [[1.	SOFTWARE DESIGN DESCRIPTION|]]<br/>
-## [[1.1.	SOFTWARE DESIGN BACKGROUND|]]<br/>
-## [[1.2.	SOFTWARE DESIGN PURPOSE|]]<br/>
-## [[1.3.	SOFTWARE DESIGN ENVIRONMENT|]]<br/>
-## [[1.4.	SOFTWARE DESIGN REFERENCE|]]<br/>
-# [[2.	SOFTWARE INSTRUCTIONS|]]<br/>
-## [[2.1.	SOFTWARE INTERFACE DESCRIPTION|]]<br/>
-## [[2.2.	GENERAL FEATURES|]]<br/>
-### [[2.2.1. Project Name|]]<br/>
-### [[2.2.2. “File” Menu|]]<br/>
-#### [[2.2.2.1. “New” Feature|]]<br/>
-#### [[2.2.2.2. “Open” Feature|]]<br/>
-#### [[2.2.2.3. “Save the current section” Feature|]]<br/>
-#### [[2.2.2.4. “Save the project as” Feature|]]<br/>
-#### [[2.2.2.5. “Delete current section data” Feature|]]<br/>
-#### [[2.2.2.6. “Export” Feature|]]<br/>
-### [[2.2.3. “Language” Menu|]]<br/>
-### [[2.2.4. “About” Menu|]]<br/>
-### [[2.2.5. Step Titles|]]<br/>
-### [[2.2.6. Step Hints|]]<br/>
-### [[2.2.7. Button Commands|]]<br/>
-### [[2.2.8. Status Bar|]]<br/>
-## [[2.3.	SPECIAL FEATURES|]]<br/>
-### [[2.3.1. Text Editing Feature|]]<br/>
-### [[2.3.2. Picture Insertion Feature|]]<br/>
-### [[2.3.3. Feature of Check in Tree Structure|]]<br/>
-### [[2.3.4. Table Input Feature|]]<br/>
-#### [[2.3.4.1. Modify Table Feature|]]<br/>
-#### [[2.3.4.2. Automatic Adding Number Feature|]]<br/>
-#### [[2.3.4.3. Checking Input Feature|]]<br/>
-#### [[2.3.4.4. Automatic Calculation Feature|]]<br/>
-#### [[2.3.4.5. Automatic Adding Mark Feature|]]<br/>
-#### [[2.3.4.6. Automatic Adding Rows or Columns|]]<br/>
-#### [[2.3.4.7. Feature of Automatic Filling Content in Transposed Position|]]<br/>
-#### [[2.3.4.8. Feature of Automatic Setting Diagonal Background Color to Gray|]]<br/>
-#### [[2.3.4.9. Feature of Setting Color for Reference Content|]]<br/>
-#### [[2.3.4.10. Automatic Filling in Content Feature|]]<br/>
-#### [[2.3.4.11. Draw Pie Chart Feature|]]<br/>
-#### [[2.3.4.12. Draw Radar Chart Feature|]]<br/>
-#### [[2.3.4.13. Draw Gantt Chart Feature|]]<br/>
-
+# [[1.	Software Design Description|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#1software-design-description-1]]<br/>
+## [[1.1.	Software Design Background|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#11software-design-background-1]]<br/>
+## [[1.2.	Software Design Purpose|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#12software-design-purpose-1]]<br/>
+## [[1.3.	Software Design Environment|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#13software-design-environment-1]]<br/>
+## [[1.4.	Software Design Reference|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#14software-design-reference-1]]<br/>
+# [[2.	Software Instructions|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2software-instructions-1]]<br/>
+## [[2.1.	Software Interface Description|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#21software-interface-description-1]]<br/>
+## [[2.2.	General Features|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#22general-features-1]]<br/>
+### [[2.2.1. Project Name|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#221-project-name-1]]<br/>
+### [[2.2.2. “File” Menu|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#222-file-menu-1]]<br/>
+#### [[2.2.2.1. “New” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2221-new-feature-1]]<br/>
+#### [[2.2.2.2. “Open” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2222-open-feature-1]]<br/>
+#### [[2.2.2.3. “Save the current section” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2223-save-the-current-section-feature-1]]<br/>
+#### [[2.2.2.4. “Save the project as” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2224-save-the-project-as-feature-1]]<br/>
+#### [[2.2.2.5. “Delete current section data” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2225-delete-current-section-data-feature-1]]<br/>
+#### [[2.2.2.6. “Export” Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2226-export-feature-1]]<br/>
+### [[2.2.3. “Language” Menu|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#223-language-menu-1]]<br/>
+### [[2.2.4. “About” Menu|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#224-about-menu-1]]<br/>
+### [[2.2.5. Step Titles|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#225-step-titles-1]]<br/>
+### [[2.2.6. Step Hints|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#226-step-hints-1]]<br/>
+### [[2.2.7. Button Commands|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#227-button-commands-1]]<br/>
+### [[2.2.8. Status Bar|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#228-status-bar-1]]<br/>
+## [[2.3.	Special Features|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#23special-features-1]]<br/>
+### [[2.3.1. Text Editing Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#231-text-editing-feature-1]]<br/>
+### [[2.3.2. Picture Insertion Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#232-picture-insertion-feature-1]]<br/>
+### [[2.3.3. Feature of Check in Tree Structure|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#233-feature-of-check-in-tree-structure-1]]<br/>
+### [[2.3.4. Table Input Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#234-table-input-feature-1]]<br/>
+#### [[2.3.4.1. Modify Table Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2341-modify-table-feature-1]]<br/>
+#### [[2.3.4.2. Automatic Adding Number Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2342-automatic-adding-number-feature-1]]<br/>
+#### [[2.3.4.3. Checking Input Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2343-checking-input-feature-1]]<br/>
+#### [[2.3.4.4. Automatic Calculation Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2344-automatic-calculation-feature-1]]<br/>
+#### [[2.3.4.5. Automatic Adding Mark Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2345-automatic-adding-mark-feature-1]]<br/>
+#### [[2.3.4.6. Automatic Adding Rows or Columns|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2346-automatic-adding-rows-or-columns-feature]]<br/>
+#### [[2.3.4.7. Feature of Automatic Filling Content in Transposed Position|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2347-feature-of-automatic-filling-content-in-transposed-position-1]]<br/>
+#### [[2.3.4.8. Feature of Automatic Setting Diagonal Background Color to Gray|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2348-feature-of-automatic-setting-diagonal-background-color-to-gray-1]]<br/>
+#### [[2.3.4.9. Feature of Setting Color for Reference Content|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#2349-feature-of-setting-color-for-reference-content-1]]<br/>
+#### [[2.3.4.10. Automatic Filling in Content Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#23410-automatic-filling-in-content-feature-1]]<br/>
+#### [[2.3.4.11. Draw Pie Chart Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#23411-draw-pie-chart-feature-1]]<br/>
+#### [[2.3.4.12. Draw Radar Chart Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#23412-draw-radar-chart-feature-1]]<br/>
+#### [[2.3.4.13. Draw Gantt Chart Feature|https://github.com/lvzt/Design-Right-software/wiki/User-Manual#23413-draw-gantt-chart-feature-1]]<br/>
+#
 # 1.	Software Design Description<br/>
 ## 1.1.	Software Design Background<br/>
 The software is named as Design Right and based on the book - Getting Design Right - A Systems Approach written by Peter L. Jackson, who is a professor in Cornell University. The book describes eight steps of the system design, but the book only uses Microsoft Word and Excel tools to complete the function of editing text and calculating data. Because these two are common use software, they bring some inconvenience when writing the document. The software of Design Right is designed to address the deficiencies of such common use software. Not only does it have basic document editing capabilities, but it also adds many automatic features such as input content checking, automatic calculation, automatic chart generation, and more.<br/>
