@@ -1,1 +1,17 @@
-Download
+# Download<br/>
+Design Right has different version for different OS.<br/>
+<br/>
+Download Link<br/>
+<br/>
+针对不同的操作系统Design Right有不同的版本与之对应。<br/>
+<br/>
+下载链接<br/>
+<br/>
+[Design Right for Windows 32-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%201.1%20%2832%29.exe/download)<br/>
+<br/>
+[Design Right for Windows 64-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%201.1%20%2864%29.exe/download)<br/>
+<br/>
+[Design Right for Linux](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%201.1%20%28Linux%29/download)<br/>
+<br/>
+[Design Right for Mac](https://sourceforge.net/projects/design-right-software/files/Executable%20program/DesignRight.dmg/download)<br/>
+<br/>
