@@ -13,7 +13,9 @@ In order to keep the window color consistent, the background color of the three 
 ### 2.1.2.Add review menu bar
 A “Review” menu bar is added on the software window. Under the menu bar, there is an “Open Review Window” command. By checking or unchecking it, the review window is opened or closed.
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_02.png)<br/>
+<br/>
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_03.png)<br/>
+<br/>
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_04.png)<br/>
 ### 2.1.3. Add Chinese step hints
 The step hints located under the step titles on the software window can display Chinese according to the selected language.
@@ -30,10 +32,12 @@ After the software is started, if the current step will use the content saved in
 If the step after jump still uses the content saved in its previous step and the review window is still opened, the content saved in its previous step will be displayed in the review window.
 With this function, as long as there is content saved in previous step and the review window is always opened, continuous jump can be realized until the current step does not use the content saved in the previous step, and then the review window will be closed.
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_08.png)<br/>
+<br/>
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_09.png)<br/>
 ### 2.2.3. Add function to return the current step from the previous step
 After using the review window to jump to the previous step, when right-click on the displayed main window, there is a “Go back to previous step” command. By clicking this command, return to the step before jumping.
 If there are many jumps made through the review window, “Go back to previous step” command can be used to achieve continuous return.
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_10.png)<br/>
+<br/>
 ![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_11.png)<br/>
 <br/>
