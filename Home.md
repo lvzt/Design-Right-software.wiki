@@ -7,8 +7,8 @@
 <br/>
 [用户手册](https://github.com/lvzt/Design-Right-software/wiki/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)<br/>
 <br/>
-[Update information of version 2.0](https://github.com/lvzt/Design-Right-software/wiki/Update-information-of-version-2.0)
+[Update information of version 2.0](https://github.com/lvzt/Design-Right-software/wiki/Update-information-of-version-2.0)<br/>
 <br/>
-[2.0版本升级信息](https://github.com/lvzt/Design-Right-software/wiki/2.0%E7%89%88%E6%9C%AC%E5%8D%87%E7%BA%A7%E4%BF%A1%E6%81%AF)
+[2.0版本升级信息](https://github.com/lvzt/Design-Right-software/wiki/2.0%E7%89%88%E6%9C%AC%E5%8D%87%E7%BA%A7%E4%BF%A1%E6%81%AF)<br/>
 <br/>
 
