@@ -2,7 +2,7 @@
 ## 1.Software upgrade description
 ### 1.1.Software upgrade background
 After the Design Right software version 1.0 was completed, some defects and deficiencies have been discovered after a period of use, so the software is upgraded to fix these defects and deficiencies, and improve convenience according to user habits.
-[](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_01.png)
+![](https://github.com/lvzt/Design-Right-software/blob/master/pic/Version%202.0/EN/EN_01.png)<br/>
 ### 1.2.Software upgrade purpose
 The purpose of the Design Right software upgrade is to improve the usability, reliability, and efficiency of the software.
 # 2.Software upgrade instructions
