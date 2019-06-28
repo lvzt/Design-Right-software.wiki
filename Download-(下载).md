@@ -7,17 +7,17 @@ Download Link<br/>
 
 下载链接<br/>
 <br/>
-For version 2.0<br/>
+For version 2.1<br/>
 
-2.0 版本下载<br/>
+2.1 版本下载<br/>
 <br/>
-[Design Right 2.0 for Windows 32-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.0/Design%20Right%202.0%20%2832bit%29.exe/download)<br/>
+[Design Right 2.1 for Windows 32-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.1/Design%20Right%202.1%20%2832bit%29.exe/download)<br/>
 <br/>
-[Design Right 2.0 for Windows 64-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.0/Design%20Right%202.0%20%2864bit%29.exe/download)<br/>
+[Design Right 2.1 for Windows 64-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.1/Design%20Right%202.1%20%2864bit%29.exe/download)<br/>
 <br/>
-[Design Right 2.0 for Linux](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.0/Design%20Right%202.0/download)<br/>
+[Design Right 2.1 for Linux](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.1/Design%20Right%202.1%20%28Linux%29/download)<br/>
 <br/>
-[Design Right 2.0 for Mac](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.0/Design%20Right%202.0.dmg/download)<br/>
+[Design Right 2.1 for Mac](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%202.1/Design%20Right%202.1.dmg/download)<br/>
 <br/>
 <br/>
 <br/>
