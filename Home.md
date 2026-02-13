@@ -13,5 +13,5 @@
 <br/>
 [Update information of version 3.0](https://github.com/lvzt/Design-Right-software/wiki/Update-information-of-version-3.0)<br/>
 <br/>
-[3.0版本升级信息]()<br/>
+[3.0版本升级信息](https://github.com/lvzt/Design-Right-software/wiki/3.0%E7%89%88%E6%9C%AC%E5%8D%87%E7%BA%A7%E4%BF%A1%E6%81%AF)<br/>
 <br/>
