@@ -1,7 +1,3 @@
-Software upgrade specification
-
-# 
-
 # **1. Software upgrade description**
 
 ## 1.1. Software upgrade background
