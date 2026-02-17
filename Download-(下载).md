@@ -7,6 +7,18 @@ Download Link<br/>
 
 下载链接<br/>
 <br/>
+For version 3.0<br/>
+
+3.0 版本下载<br/>
+<br/>
+[Design Right 3.0 for Windows 10 64-bit](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%203.0/Design%20Right%203.0.exe/download)<br/>
+<br/>
+[Design Right 3.0 for Linux](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%203.0/Design%20Right%203.0%20for%20Linux/)<br/>
+<br/>
+[Design Right 3.0 for Mac](https://sourceforge.net/projects/design-right-software/files/Executable%20program/Design%20Right%203.0/Design%20Right%203.0%20MacOS/download)<br/>
+<br/>
+<br/>
+<br/>
 For version 2.1<br/>
 
 2.1 版本下载<br/>
